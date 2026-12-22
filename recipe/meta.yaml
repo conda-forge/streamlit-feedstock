@@ -1,5 +1,5 @@
 {% set name = "streamlit" %}
-{% set version = "1.68.0" %}
+{% set version = "1.69.0" %}
 
 
 package:
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/streamlit-{{ version }}.tar.gz
-  sha256: c8801d954f35dc7428bfa6caf19f341b90e0646862da6bfd12e94144f0b2ba59
+  sha256: c2eb1bbbbe9a4a8a7b07e8aee4603d2893d5a9ff65778c036e8e120f8d13e245
 
 build:
   number: 0
@@ -30,7 +30,7 @@ requirements:
     - starlette >=0.46.0,<2
     - uvicorn >=0.30.0,<1
     - websockets >=12.0.0,<18
-    - altair >=5.0.0,<7,!=5.4.0,!=5.4.1
+    - altair !=5.4.0,!=5.4.1,<7,>=5.0.0
     - blinker >=1.5.0,<2
     - cachetools >=5.5,<8
     - click >=7.0,<9
@@ -40,7 +40,7 @@ requirements:
     - pandas >=1.5.3,<4
     - pillow >=9.2.0,<14
     - protobuf >=5.26.1,<8
-    - pyarrow >=12.0.0,!=25.0.0,<27
+    - pyarrow !=25.0.0,<27,>=12.0.0
     - pydeck >=0.8.0b4,<1
     - python >={{ python_min }}
     - requests >=2.27,<3
